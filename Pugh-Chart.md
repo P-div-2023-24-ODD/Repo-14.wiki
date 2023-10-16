@@ -1,5 +1,5 @@
 |Task 1- Assign weights to the objectives|
-|objectives     | |weights      |
+|objectives     | weights       |
 |--------------:|---------------|
 |      Safety   | 6             |
 | Ease of use   | 4             |
