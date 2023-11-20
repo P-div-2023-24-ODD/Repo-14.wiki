@@ -21,6 +21,8 @@
 ![PAPER CHANNEL](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/d30b717f-cd03-489f-a2e4-baecb5cb34fc)
 ## GENEVA WHEEL
 ![genewa wheel](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/f2b03b96-2168-4c15-9e35-32ebe22a10b5)
+## SPROCKET WHEEL
+![SPRCKET WHEEL](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/fd50d780-9ae2-4988-bc1d-cdcbb347e7d5)
 ## ASSEMBLY
 ![machine](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/c505535e-af60-4a1c-923c-eb5a429901dc)
 
