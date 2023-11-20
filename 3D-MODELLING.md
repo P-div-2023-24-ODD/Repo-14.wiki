@@ -26,7 +26,8 @@
 ## SPACERS
 ![SPACERS](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/a79d3668-fb03-4e5b-b6b8-aa24425e4db6)
 ## ASSEMBLY
-![machine](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/c505535e-af60-4a1c-923c-eb5a429901dc)
+![paper cutting machine](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/476a0224-d1b5-440d-a041-143c3c986124)
+
 
 
 
