@@ -29,4 +29,5 @@ Torque net=7.06696N-m
 Motor Selected for Dc motor = 10 RPM
 
 ADAPTER SELECTION 
+
 Adapter selected= 12V @ 2A
