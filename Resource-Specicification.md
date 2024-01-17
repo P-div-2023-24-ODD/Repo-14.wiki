@@ -24,7 +24,7 @@ Factor of safety=1.5
 
 Torque net=4.7113*1.5
 
-Torque net=7.06696N-m
+Torque net=7.06696kg-cm
 
 Motor Selected for Dc motor = 10 RPM
 
